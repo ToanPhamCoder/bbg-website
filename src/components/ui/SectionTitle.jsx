@@ -8,22 +8,43 @@ function SectionTitle({
   align = 'left',
   className = '',
   as: Heading = 'h2',
+  id,
+  tone = 'default',
 }) {
   const alignment =
     align === 'center' ? 'mx-auto items-center text-center' : 'text-left';
+  const isLight = tone === 'light';
 
   return (
-    <div className={cn('flex max-w-2xl flex-col gap-3', alignment, className)}>
+    <div className={cn('flex max-w-2xl flex-col gap-4', alignment, className)}>
       {eyebrow ? (
-        <p className="text-caption text-brand-700 font-medium tracking-wide uppercase">
+        <p
+          className={cn(
+            'text-sm font-semibold tracking-[0.14em] uppercase',
+            isLight ? 'text-white/80' : 'text-primary'
+          )}
+        >
           {eyebrow}
         </p>
       ) : null}
-      <Heading className="font-display text-headline text-ink text-balance">
+      <Heading
+        id={id}
+        className={cn(
+          'text-headline text-balance',
+          isLight ? 'text-white' : 'text-heading'
+        )}
+      >
         {title}
       </Heading>
       {description ? (
-        <p className="text-body text-ink-muted">{description}</p>
+        <p
+          className={cn(
+            'text-base leading-relaxed sm:text-lg',
+            isLight ? 'text-white/85' : 'text-paragraph'
+          )}
+        >
+          {description}
+        </p>
       ) : null}
     </div>
   );

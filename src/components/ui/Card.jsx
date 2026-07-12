@@ -6,13 +6,16 @@ function Card({
   className = '',
   as: Component = 'article',
   padding = true,
+  hover = false,
   ...props
 }) {
   return (
     <Component
       className={cn(
-        'border-border bg-surface shadow-soft rounded-xl border',
-        padding && 'p-6',
+        'border-border-soft shadow-card rounded-[20px] border bg-white',
+        padding && 'p-6 sm:p-8',
+        hover &&
+          'hover:shadow-card-hover transition-all duration-300 hover:-translate-y-2',
         className
       )}
       {...props}

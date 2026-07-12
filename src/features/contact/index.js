@@ -1,4 +1,1 @@
-/**
- * Contact feature barrel — place form components here later.
- */
-export {};
+export { default as ContactPageView } from './ContactPageView';

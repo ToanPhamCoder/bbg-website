@@ -1,18 +1,16 @@
-import { PageLayout } from '@/layouts';
-import { Card } from '@/components/ui';
-import { placeholderPages } from '@/data';
+import { Meta } from '@/components/common';
+import { AboutPageView } from '@/features/about';
 
 function AboutPage() {
-  const content = placeholderPages.about;
-
   return (
-    <PageLayout title={content.title} description={content.subtitle}>
-      <Card>
-        <p className="text-body text-ink-muted">
-          About feature scaffold. Content blocks TBD.
-        </p>
-      </Card>
-    </PageLayout>
+    <>
+      <Meta
+        title="Giới thiệu"
+        description="Tìm hiểu câu chuyện, sứ mệnh, tầm nhìn và đội ngũ của BBG Marketing Agency."
+        path="/about"
+      />
+      <AboutPageView />
+    </>
   );
 }
 

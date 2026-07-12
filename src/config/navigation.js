@@ -1,29 +1,39 @@
 /**
- * Primary navigation used by Navbar / Footer skeletons.
+ * Primary navigation used by Navbar / Footer.
  */
 export const mainNavigation = [
-  { label: 'Home', path: '/', end: true },
-  { label: 'About', path: '/about' },
-  { label: 'Services', path: '/services' },
-  { label: 'Portfolio', path: '/portfolio' },
-  { label: 'Contact', path: '/contact' },
+  { label: 'Trang chủ', path: '/', end: true },
+  { label: 'Giới thiệu', path: '/about' },
+  { label: 'Dịch vụ', path: '/services' },
+  { label: 'Dự án', path: '/portfolio' },
+  { label: 'Liên hệ', path: '/contact' },
 ];
 
 export const footerNavigation = [
   {
-    title: 'Company',
+    title: 'Công ty',
     links: [
-      { label: 'About', path: '/about' },
-      { label: 'Services', path: '/services' },
-      { label: 'Portfolio', path: '/portfolio' },
-      { label: 'Contact', path: '/contact' },
+      { label: 'Giới thiệu', path: '/about' },
+      { label: 'Dịch vụ', path: '/services' },
+      { label: 'Dự án', path: '/portfolio' },
+      { label: 'Liên hệ', path: '/contact' },
     ],
   },
   {
-    title: 'Legal',
+    title: 'Dịch vụ',
     links: [
-      { label: 'Privacy', path: '/privacy' },
-      { label: 'Terms', path: '/terms' },
+      { label: 'Facebook Ads', path: '/services' },
+      { label: 'TikTok Ads', path: '/services' },
+      { label: 'Branding', path: '/services' },
+      { label: 'Affiliate', path: '/services' },
+    ],
+  },
+  {
+    title: 'Hỗ trợ',
+    links: [
+      { label: 'Chính sách bảo mật', path: '/privacy' },
+      { label: 'Điều khoản', path: '/terms' },
+      { label: 'FAQ', path: '/contact' },
     ],
   },
 ];

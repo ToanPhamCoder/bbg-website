@@ -5,26 +5,28 @@
 export const siteConfig = {
   name: 'BBG Marketing Agency',
   shortName: 'BBG',
-  tagline: 'Strategic brand, digital, and growth marketing.',
+  legalName: 'CÔNG TY TNHH QUẢNG CÁO BBG',
+  tagline: 'Giải pháp Digital Marketing toàn diện cho doanh nghiệp.',
   description:
-    'BBG helps ambitious brands grow through strategy, creative, and performance marketing.',
+    'BBG đồng hành cùng thương hiệu tăng trưởng bền vững qua chiến lược, sáng tạo và performance marketing.',
   url: 'https://bbg.agency',
-  locale: 'en-US',
+  locale: 'vi-VN',
   contact: {
     email: 'hello@bbg.agency',
-    phone: '+1 (000) 000-0000',
-    address: 'Architecture placeholder — address TBD',
+    phone: '+84 900 000 000',
+    address: 'TP. Hồ Chí Minh, Việt Nam',
   },
   social: {
+    facebook: 'https://facebook.com',
     linkedin: 'https://linkedin.com',
+    tiktok: 'https://tiktok.com',
     instagram: 'https://instagram.com',
-    twitter: 'https://twitter.com',
   },
   seo: {
     titleTemplate: '%s | BBG Marketing Agency',
     defaultTitle: 'BBG Marketing Agency',
     defaultDescription:
-      'BBG Marketing Agency — strategic brand, digital, and growth marketing.',
+      'BBG Marketing Agency — giải pháp Digital Marketing toàn diện cho doanh nghiệp.',
   },
 };
 

@@ -9,7 +9,7 @@ function MainLayout() {
   useScrollToTop();
 
   return (
-    <div className="bg-surface-muted flex min-h-screen flex-col">
+    <div className="bg-background flex min-h-screen flex-col">
       <Navbar />
       <main className="flex-1">
         <Outlet />

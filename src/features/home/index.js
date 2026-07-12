@@ -1,4 +1,10 @@
-/**
- * Home feature barrel — place section components here later.
- */
-export {};
+export { default as HeroSection } from './HeroSection';
+export { default as AboutPreview } from './AboutPreview';
+export { default as ServicesSection } from './ServicesSection';
+export { default as WhyChooseSection } from './WhyChooseSection';
+export { default as StatsSection } from './StatsSection';
+export { default as PortfolioPreview } from './PortfolioPreview';
+export { default as ProcessSection } from './ProcessSection';
+export { default as TestimonialsSection } from './TestimonialsSection';
+export { default as CtaBanner } from './CtaBanner';
+export { default as ContactPreview } from './ContactPreview';

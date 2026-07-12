@@ -1,66 +1,88 @@
 @import 'tailwindcss';
 
 /* =========================================================
-   BBG Design Tokens — architecture theme (UI TBD)
+   BBG Design System — Premium Digital Agency
    ========================================================= */
 
 @theme {
-  /* Colors */
-  --color-brand-50: #f0fdfa;
-  --color-brand-100: #ccfbf1;
-  --color-brand-200: #99f6e4;
-  --color-brand-300: #5eead4;
-  --color-brand-400: #2dd4bf;
-  --color-brand-500: #14b8a6;
-  --color-brand-600: #0d9488;
-  --color-brand-700: #0f766e;
-  --color-brand-800: #115e59;
-  --color-brand-900: #134e4a;
-  --color-brand-950: #042f2e;
+  /* Primary */
+  --color-primary: #1296db;
+  --color-primary-600: #0b84cf;
+  --color-primary-700: #0870b5;
+  --color-primary-light: #eaf7ff;
 
-  --color-accent-50: #fff7ed;
-  --color-accent-100: #ffedd5;
-  --color-accent-200: #fed7aa;
-  --color-accent-300: #fdba74;
-  --color-accent-400: #fb923c;
-  --color-accent-500: #f97316;
-  --color-accent-600: #ea580c;
-  --color-accent-700: #c2410c;
-  --color-accent-800: #9a3412;
-  --color-accent-900: #7c2d12;
+  /* Secondary / Orange accents */
+  --color-orange: #f28b22;
+  --color-orange-hover: #e47600;
+  --color-orange-light: #fff5ea;
+
+  /* Neutrals */
+  --color-background: #f8fafc;
+  --color-white: #ffffff;
+  --color-border: #e5e7eb;
+  --color-border-soft: #eef2f7;
+  --color-heading: #1f2937;
+  --color-paragraph: #6b7280;
+  --color-caption: #9ca3af;
+  --color-nav: #374151;
+  --color-footer: #0b1e33;
+  --color-footer-muted: #cbd5e1;
+
+  /* Compat aliases used by existing components */
+  --color-brand-50: #eaf7ff;
+  --color-brand-100: #d6effc;
+  --color-brand-200: #a8dbf5;
+  --color-brand-300: #6fc0ea;
+  --color-brand-400: #3aa8df;
+  --color-brand-500: #1296db;
+  --color-brand-600: #0b84cf;
+  --color-brand-700: #0870b5;
+  --color-brand-800: #065a92;
+  --color-brand-900: #044771;
+  --color-brand-950: #032f4c;
+
+  --color-accent-50: #fff5ea;
+  --color-accent-100: #ffe8cc;
+  --color-accent-200: #ffd099;
+  --color-accent-300: #ffb566;
+  --color-accent-400: #f8a040;
+  --color-accent-500: #f28b22;
+  --color-accent-600: #e47600;
+  --color-accent-700: #c26200;
+  --color-accent-800: #9a4e00;
+  --color-accent-900: #7a3e00;
 
   --color-surface: #ffffff;
   --color-surface-muted: #f8fafc;
-  --color-surface-dark: #0f172a;
-  --color-ink: #0f172a;
-  --color-ink-muted: #475569;
-  --color-ink-subtle: #94a3b8;
-  --color-border: #e2e8f0;
-  --color-border-strong: #cbd5e1;
+  --color-surface-dark: #0b1e33;
+  --color-ink: #1f2937;
+  --color-ink-muted: #6b7280;
+  --color-ink-subtle: #9ca3af;
+  --color-border-strong: #d1d5db;
   --color-success: #16a34a;
   --color-warning: #ca8a04;
   --color-danger: #dc2626;
 
-  /* Typography */
-  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Fraunces', ui-serif, Georgia, serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* Typography — Poppins */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --text-display: clamp(2.5rem, 5vw, 4rem);
-  --text-display--line-height: 1.1;
-  --text-display--font-weight: 600;
+  --text-display: clamp(2.25rem, 5vw, 3.75rem);
+  --text-display--line-height: 1.15;
+  --text-display--font-weight: 800;
   --text-display--letter-spacing: -0.02em;
 
   --text-headline: clamp(1.75rem, 3vw, 2.5rem);
-  --text-headline--line-height: 1.2;
-  --text-headline--font-weight: 600;
+  --text-headline--line-height: 1.25;
+  --text-headline--font-weight: 800;
 
   --text-title: 1.25rem;
   --text-title--line-height: 1.4;
-  --text-title--font-weight: 600;
+  --text-title--font-weight: 700;
 
   --text-body: 1rem;
-  --text-body--line-height: 1.65;
+  --text-body--line-height: 1.7;
 
   --text-caption: 0.875rem;
   --text-caption--line-height: 1.5;
@@ -70,30 +92,37 @@
   --container-narrow: 42rem;
   --container-wide: 80rem;
 
-  /* Spacing scale extensions */
+  /* Spacing */
   --spacing-18: 4.5rem;
   --spacing-22: 5.5rem;
   --spacing-30: 7.5rem;
-  --spacing-section: clamp(4rem, 8vw, 7.5rem);
+  --spacing-section: clamp(4.5rem, 9vw, 7.5rem);
 
   /* Radius */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-input: 0.75rem;
+  --radius-button: 0.875rem;
+  --radius-image: 1.125rem;
+  --radius-card: 1.25rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
   --radius-2xl: 1.5rem;
   --radius-pill: 9999px;
 
-  /* Shadow */
-  --shadow-soft: 0 4px 24px -4px rgb(15 23 42 / 0.08);
-  --shadow-card: 0 8px 30px -8px rgb(15 23 42 / 0.12);
-  --shadow-elevated: 0 16px 48px -12px rgb(15 23 42 / 0.18);
-  --shadow-focus: 0 0 0 3px rgb(13 148 136 / 0.35);
+  /* Shadows */
+  --shadow-soft: 0 10px 35px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 10px 35px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 18px 45px rgba(18, 150, 219, 0.18);
+  --shadow-elevated: 0 20px 50px rgba(18, 150, 219, 0.16);
+  --shadow-focus: 0 0 0 4px rgba(18, 150, 219, 0.15);
+  --shadow-button: 0 8px 24px rgba(18, 150, 219, 0.28);
 
   /* Animation */
-  --animate-fade-in: fade-in 0.4s ease-out both;
-  --animate-slide-up: slide-up 0.5s ease-out both;
-  --animate-pulse-soft: pulse-soft 2s ease-in-out infinite;
+  --animate-fade-in: fade-in 0.5s ease-out both;
+  --animate-slide-up: slide-up 0.6s ease-out both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 2.4s ease-in-out infinite;
 
   @keyframes fade-in {
     from {
@@ -107,11 +136,21 @@
   @keyframes slide-up {
     from {
       opacity: 0;
-      transform: translateY(12px);
+      transform: translateY(24px);
     }
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
     }
   }
 
@@ -143,9 +182,9 @@
     margin: 0;
     min-height: 100vh;
     font-family: var(--font-sans);
-    color: var(--color-ink);
-    background-color: var(--color-surface-muted);
-    line-height: 1.65;
+    color: var(--color-paragraph);
+    background-color: var(--color-background);
+    line-height: 1.7;
   }
 
   #root {
@@ -159,8 +198,13 @@
   h5,
   h6 {
     font-family: var(--font-display);
-    color: var(--color-ink);
-    line-height: 1.2;
+    color: var(--color-heading);
+    font-weight: 800;
+    line-height: 1.25;
+  }
+
+  p {
+    color: var(--color-paragraph);
   }
 
   a {
@@ -187,9 +231,66 @@
   }
 }
 
+@layer components {
+  .glass-nav {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .section-pad {
+    padding-block: var(--spacing-section);
+  }
+
+  .input-field {
+    width: 100%;
+    border-radius: var(--radius-input);
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    padding: 0.875rem 1rem;
+    color: var(--color-heading);
+    transition:
+      border-color 300ms ease,
+      box-shadow 300ms ease;
+  }
+
+  .input-field::placeholder {
+    color: var(--color-caption);
+  }
+
+  .input-field:focus {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-focus);
+    outline: none;
+  }
+
+  .icon-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 1rem;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
   }
 
   .container-content {
@@ -211,5 +312,24 @@
     max-width: var(--container-wide);
     margin-inline: auto;
     padding-inline: 1.25rem;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(180deg, #f9fcff 0%, #f2f9ff 100%);
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, #1296db, #0b84cf);
+  }
+
+  .gradient-cta {
+    background: linear-gradient(135deg, #1296db, #0a6eb0);
+  }
+
+  .blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(60px);
+    pointer-events: none;
   }
 }
