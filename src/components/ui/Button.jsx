@@ -4,17 +4,20 @@ import { cn } from '@/utils';
 
 const variants = {
   primary:
-    'bg-brand-700 text-white hover:bg-brand-800 focus-visible:shadow-focus',
-  secondary: 'bg-ink text-white hover:bg-slate-800 focus-visible:shadow-focus',
-  outline:
-    'border border-border-strong bg-transparent text-ink hover:bg-surface-muted',
-  ghost: 'bg-transparent text-ink hover:bg-surface-muted',
+    'bg-primary text-white shadow-button hover:bg-primary-600 hover:shadow-card-hover',
+  secondary:
+    'bg-white text-primary border-2 border-primary hover:bg-primary-light',
+  orange:
+    'bg-orange text-white shadow-[0_8px_24px_rgba(242,139,34,0.28)] hover:bg-orange-hover',
+  white:
+    'bg-white text-primary shadow-soft hover:bg-primary-light hover:shadow-card-hover',
+  ghost: 'bg-transparent text-nav hover:text-primary hover:bg-primary-light',
 };
 
 const sizes = {
-  sm: 'h-9 px-3 text-sm',
-  md: 'h-11 px-5 text-sm',
-  lg: 'h-12 px-6 text-base',
+  sm: 'h-10 px-4 text-sm',
+  md: 'h-12 px-6 text-sm',
+  lg: 'h-14 px-8 text-base',
 };
 
 function Button({
@@ -29,7 +32,7 @@ function Button({
   ...props
 }) {
   const classes = cn(
-    'inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50',
+    'inline-flex items-center justify-center gap-2 rounded-[14px] font-semibold transition-all duration-300 disabled:cursor-not-allowed disabled:opacity-50',
     variants[variant],
     sizes[size],
     className

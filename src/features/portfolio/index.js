@@ -1,4 +1,1 @@
-/**
- * Portfolio feature barrel — place section components here later.
- */
-export {};
+export { default as PortfolioPageView } from './PortfolioPageView';

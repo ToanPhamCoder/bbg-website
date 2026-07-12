@@ -1,12 +1,12 @@
 import { memo } from 'react';
 import { NavLink } from 'react-router-dom';
-import { HiOutlineMenuAlt3, HiOutlineX } from 'react-icons/hi';
-import { Container, Button } from '@/components/ui';
-import { mainNavigation } from '@/config';
-import { siteConfig } from '@/config';
+import { Menu, X } from 'lucide-react';
+import { Container, Button, BrandWordmark } from '@/components/ui';
+import { mainNavigation, siteConfig } from '@/config';
 import { useAppContext } from '@/context';
 import { useScrollPosition } from '@/hooks';
 import { cn } from '@/utils';
+import logo from '@/assets/images/logo.jpg';
 
 function Navbar() {
   const { isNavOpen, toggleNav, closeNav } = useAppContext();
@@ -16,22 +16,26 @@ function Navbar() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 border-b transition-colors duration-200',
-        isScrolled
-          ? 'border-border bg-surface/95 backdrop-blur'
-          : 'bg-surface border-transparent'
+        'glass-nav sticky top-0 z-50 border-b transition-all duration-300',
+        isScrolled ? 'border-border shadow-soft' : 'border-transparent'
       )}
     >
-      <Container className="flex h-16 items-center justify-between gap-4">
+      <Container className="flex h-[72px] items-center justify-between gap-4">
         <NavLink
           to="/"
-          className="font-display text-title text-brand-800"
+          className="flex items-center gap-2.5 sm:gap-3"
           onClick={closeNav}
+          aria-label={siteConfig.name}
         >
-          {siteConfig.shortName}
+          <img
+            src={logo}
+            alt={siteConfig.legalName}
+            className="shadow-soft h-12 w-12 rounded-full object-cover sm:h-14 sm:w-14"
+          />
+          <BrandWordmark size="md" className="hidden sm:inline-flex" />
         </NavLink>
 
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {mainNavigation.map((item) => (
             <NavLink
               key={item.path}
@@ -39,10 +43,10 @@ function Navbar() {
               end={item.end}
               className={({ isActive }) =>
                 cn(
-                  'rounded-md px-3 py-2 text-sm font-medium transition-colors',
+                  'rounded-[12px] px-3.5 py-2 text-sm font-medium transition-colors duration-300',
                   isActive
-                    ? 'bg-brand-50 text-brand-800'
-                    : 'text-ink-muted hover:bg-surface-muted hover:text-ink'
+                    ? 'bg-primary-light text-primary'
+                    : 'text-nav hover:text-primary'
                 )
               }
             >
@@ -51,29 +55,25 @@ function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <Button to="/contact" size="sm">
-            Get in touch
+            Nhận tư vấn
           </Button>
         </div>
 
         <button
           type="button"
-          className="border-border inline-flex h-10 w-10 items-center justify-center rounded-md border md:hidden"
-          aria-label={isNavOpen ? 'Close menu' : 'Open menu'}
+          className="border-border text-nav inline-flex h-11 w-11 items-center justify-center rounded-[12px] border lg:hidden"
+          aria-label={isNavOpen ? 'Đóng menu' : 'Mở menu'}
           aria-expanded={isNavOpen}
           onClick={toggleNav}
         >
-          {isNavOpen ? (
-            <HiOutlineX className="h-5 w-5" />
-          ) : (
-            <HiOutlineMenuAlt3 className="h-5 w-5" />
-          )}
+          {isNavOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </Container>
 
       {isNavOpen ? (
-        <div className="border-border bg-surface border-t md:hidden">
+        <div className="border-border border-t bg-white/95 backdrop-blur-xl lg:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {mainNavigation.map((item) => (
               <NavLink
@@ -83,10 +83,10 @@ function Navbar() {
                 onClick={closeNav}
                 className={({ isActive }) =>
                   cn(
-                    'rounded-md px-3 py-3 text-sm font-medium',
+                    'rounded-[12px] px-3 py-3 text-sm font-medium',
                     isActive
-                      ? 'bg-brand-50 text-brand-800'
-                      : 'text-ink-muted hover:bg-surface-muted'
+                      ? 'bg-primary-light text-primary'
+                      : 'text-nav hover:bg-background'
                   )
                 }
               >
@@ -94,7 +94,7 @@ function Navbar() {
               </NavLink>
             ))}
             <Button to="/contact" className="mt-2" onClick={closeNav}>
-              Get in touch
+              Nhận tư vấn
             </Button>
           </Container>
         </div>

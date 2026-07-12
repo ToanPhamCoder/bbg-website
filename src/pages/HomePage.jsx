@@ -1,22 +1,32 @@
-import { PageLayout } from '@/layouts';
-import { Card } from '@/components/ui';
-import { placeholderPages } from '@/data';
+import {
+  WebsiteIntro,
+  HeroSection,
+  AboutPreview,
+  ServicesSection,
+  WhyChooseSection,
+  StatsSection,
+  PortfolioPreview,
+  ProcessSection,
+  TestimonialsSection,
+  CtaBanner,
+  ContactPreview,
+} from '@/features/home';
 
 function HomePage() {
-  const content = placeholderPages.home;
-
   return (
-    <PageLayout
-      eyebrow="BBG"
-      title={content.title}
-      description={content.subtitle}
-    >
-      <Card>
-        <p className="text-body text-ink-muted">
-          Home feature scaffold. Landing sections will be built later.
-        </p>
-      </Card>
-    </PageLayout>
+    <>
+      <WebsiteIntro />
+      <HeroSection />
+      <AboutPreview />
+      <ServicesSection />
+      <WhyChooseSection />
+      <StatsSection />
+      <PortfolioPreview />
+      <ProcessSection />
+      <TestimonialsSection />
+      <CtaBanner />
+      <ContactPreview />
+    </>
   );
 }
 

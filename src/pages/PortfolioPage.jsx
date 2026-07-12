@@ -1,18 +1,16 @@
-import { PageLayout } from '@/layouts';
-import { Card } from '@/components/ui';
-import { placeholderPages } from '@/data';
+import { Meta } from '@/components/common';
+import { PortfolioPageView } from '@/features/portfolio';
 
 function PortfolioPage() {
-  const content = placeholderPages.portfolio;
-
   return (
-    <PageLayout title={content.title} description={content.subtitle}>
-      <Card>
-        <p className="text-body text-ink-muted">
-          Portfolio feature scaffold. Case studies TBD.
-        </p>
-      </Card>
-    </PageLayout>
+    <>
+      <Meta
+        title="Dự án"
+        description="Khám phá portfolio và case study Digital Marketing tiêu biểu của BBG."
+        path="/portfolio"
+      />
+      <PortfolioPageView />
+    </>
   );
 }
 

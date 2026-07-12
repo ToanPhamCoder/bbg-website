@@ -1,4 +1,1 @@
-/**
- * Services feature barrel — place section components here later.
- */
-export {};
+export { default as ServicesPageView } from './ServicesPageView';

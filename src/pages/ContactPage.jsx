@@ -1,23 +1,16 @@
-import { PageLayout } from '@/layouts';
-import { Card, Button } from '@/components/ui';
-import { placeholderPages } from '@/data';
-import { siteConfig } from '@/config';
+import { Meta } from '@/components/common';
+import { ContactPageView } from '@/features/contact';
 
 function ContactPage() {
-  const content = placeholderPages.contact;
-
   return (
-    <PageLayout title={content.title} description={content.subtitle}>
-      <Card className="space-y-4">
-        <p className="text-body text-ink-muted">
-          Contact form scaffold. React Hook Form + Spring Boot endpoint TBD.
-        </p>
-        <p className="text-caption text-ink-subtle">
-          {siteConfig.contact.email}
-        </p>
-        <Button href={`mailto:${siteConfig.contact.email}`}>Email us</Button>
-      </Card>
-    </PageLayout>
+    <>
+      <Meta
+        title="Liên hệ"
+        description="Liên hệ BBG qua hotline, email, Messenger, Zalo hoặc form tư vấn."
+        path="/contact"
+      />
+      <ContactPageView />
+    </>
   );
 }
 
