@@ -5,6 +5,11 @@
 export const siteConfig = {
   name: 'BBG Marketing Agency',
   shortName: 'BBG',
+  brand: {
+    top: 'Digital',
+    main: 'BBG',
+    bottom: 'Marketing',
+  },
   legalName: 'CÔNG TY TNHH QUẢNG CÁO BBG',
   tagline: 'Giải pháp Digital Marketing toàn diện cho doanh nghiệp.',
   description:

@@ -2,7 +2,7 @@ import { memo } from 'react';
 import { Link } from 'react-router-dom';
 import { Music2 } from 'lucide-react';
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from 'react-icons/fa';
-import { Container, Button } from '@/components/ui';
+import { Container, Button, BrandWordmark } from '@/components/ui';
 import { footerNavigation, siteConfig } from '@/config';
 import logo from '@/assets/images/logo.jpg';
 
@@ -27,10 +27,8 @@ function Footer() {
               className="h-14 w-14 rounded-full object-cover"
             />
             <div>
-              <p className="text-lg font-extrabold text-white">
-                {siteConfig.shortName}
-              </p>
-              <p className="text-footer-muted text-xs">
+              <BrandWordmark size="sm" className="items-start" />
+              <p className="text-footer-muted mt-1.5 text-xs">
                 {siteConfig.legalName}
               </p>
             </div>

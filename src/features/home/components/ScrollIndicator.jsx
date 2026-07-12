@@ -13,7 +13,7 @@ function ScrollIndicator() {
       transition={{ delay: 1.1, duration: 0.5 }}
     >
       <span className="text-caption text-xs tracking-wide uppercase">
-        Scroll
+        Cuộn
       </span>
       <motion.span
         animate={{ y: [0, 8, 0] }}

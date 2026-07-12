@@ -15,3 +15,4 @@ export { default as ServiceCard } from './ServiceCard';
 export { default as TeamCard } from './TeamCard';
 export { default as PageHero } from './PageHero';
 export { default as CtaSection } from './CtaSection';
+export { default as BrandWordmark } from './BrandWordmark';

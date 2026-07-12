@@ -1,4 +1,5 @@
 import {
+  WebsiteIntro,
   HeroSection,
   AboutPreview,
   ServicesSection,
@@ -14,6 +15,7 @@ import {
 function HomePage() {
   return (
     <>
+      <WebsiteIntro />
       <HeroSection />
       <AboutPreview />
       <ServicesSection />

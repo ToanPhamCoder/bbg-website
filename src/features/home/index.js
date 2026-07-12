@@ -8,3 +8,4 @@ export { default as ProcessSection } from './ProcessSection';
 export { default as TestimonialsSection } from './TestimonialsSection';
 export { default as CtaBanner } from './CtaBanner';
 export { default as ContactPreview } from './ContactPreview';
+export { default as WebsiteIntro } from './WebsiteIntro';

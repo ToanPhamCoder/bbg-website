@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
-import { Container, Button } from '@/components/ui';
+import { Container, Button, BrandWordmark } from '@/components/ui';
 import { mainNavigation, siteConfig } from '@/config';
 import { useAppContext } from '@/context';
 import { useScrollPosition } from '@/hooks';
@@ -23,7 +23,7 @@ function Navbar() {
       <Container className="flex h-[72px] items-center justify-between gap-4">
         <NavLink
           to="/"
-          className="flex items-center gap-3"
+          className="flex items-center gap-2.5 sm:gap-3"
           onClick={closeNav}
           aria-label={siteConfig.name}
         >
@@ -32,9 +32,7 @@ function Navbar() {
             alt={siteConfig.legalName}
             className="shadow-soft h-12 w-12 rounded-full object-cover sm:h-14 sm:w-14"
           />
-          <span className="text-heading hidden text-sm font-extrabold tracking-wide sm:block">
-            {siteConfig.shortName}
-          </span>
+          <BrandWordmark size="md" className="hidden sm:inline-flex" />
         </NavLink>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">

@@ -16,3 +16,4 @@ export { aboutPage } from './about';
 export { servicesPage } from './servicesPage';
 export { portfolioPage } from './portfolio';
 export { contactPage } from './contact';
+export { marqueeServices } from './marquee';
